@@ -1,0 +1,30 @@
+Microsoft Learning Portal
+https://learn.microsoft.com/en-us/training/browse/?products=power-bi
+
+
+
+Youtube Playlists
+https://www.youtube.com/@MicrosoftPowerBI/featured
+https://www.youtube.com/@GuyInACube
+
+
+Community Learning Materials
+
+https://learn.microsoft.com/en-us/power-bi/fundamentals/desktop-getting-started
+
+https://community.fabric.microsoft.com/t5/Power-BI-forums/ct-p/powerbi
+
+https://community.fabric.microsoft.com/t5/Data-Stories-Gallery/bd-p/DataStoriesGallery
+
+
+Certification Link
+https://learn.microsoft.com/en-us/credentials/certifications/data-analyst-associate/?practice-assessment-type=certification
+
+
+
+
+Datasets:
+Kaggle.com
+https://archive.ics.uci.edu/ UCI ML Repo
+
+
